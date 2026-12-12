@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Rounded square in the accent color. Change fill to match --accent in styles.css -->
-  <rect width="64" height="64" rx="16" fill="#2F45D8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#4CC9F0"/><text x="32" y="41" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-weight="700" font-size="22" fill="#0A0C10">&lt;S/&gt;</text></svg>
