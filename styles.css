@@ -61,5 +61,19 @@ details.faq p{margin:0 0 20px;color:#B4BAC4}
 .panel{position:relative;overflow:hidden;border-radius:28px;padding:clamp(36px,6vw,72px);background:#1D4ED8}
 .panel>*{position:relative}
 .panel a.btn{background-color:#fff!important;color:#0A0C10!important}
+.panel a.btn.out{background-color:transparent!important;color:#fff!important}
+.panel a.btn.out:hover{background-color:rgba(255,255,255,.14)!important}
 @supports (animation-timeline:view()){.reveal{animation:rise both cubic-bezier(.2,.7,.2,1);animation-timeline:view();animation-range:entry 0% entry 35%}}
 @media (prefers-reduced-motion:reduce){.reveal{animation:none!important}}
+
+/* CTA terminal */
+.term{background:#0A0C10;border:1px solid rgba(255,255,255,.18);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.term-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#141922;border-bottom:1px solid rgba(255,255,255,.08);font:500 12px 'JetBrains Mono',monospace;color:#7C8595}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.term-bar i:nth-child(2){background:#FEBC2E}.term-bar i:nth-child(3){background:#28C840;margin-right:8px}
+.term-body{padding:22px 20px;font:500 clamp(11px,1.5vw,14px)/1.9 'JetBrains Mono',monospace;color:#C9D1DC;display:flex;flex-direction:column}
+.tl{opacity:0;animation:tl 10s infinite}
+.tl em{font-style:normal;color:#60A5FA;margin-right:8px}
+.tl .ok{color:#34D399}.tl .warn{color:#FBBF24}
+.cur{display:inline-block;width:9px;height:17px;margin-left:6px;vertical-align:-3px;background:#60A5FA;animation:blink 1s steps(1) infinite}
+@keyframes tl{0%{opacity:0;transform:translateX(-6px)}3%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.tl{opacity:1!important}}
