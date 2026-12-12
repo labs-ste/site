@@ -77,3 +77,25 @@ details.faq p{margin:0 0 20px;color:#B4BAC4}
 .cur{display:inline-block;width:9px;height:17px;margin-left:6px;vertical-align:-3px;background:#60A5FA;animation:blink 1s steps(1) infinite}
 @keyframes tl{0%{opacity:0;transform:translateX(-6px)}3%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.tl{opacity:1!important}}
+
+/* Helm "after" screen, drawn at native 1185x2576 and scaled to the phone */
+.scr{position:absolute;left:0;top:0;width:1185px;height:2576px;transform:scale(.19578);transform-origin:0 0;background:linear-gradient(#0E0E25,#150F3A);color:#fff;font-family:Sora,Inter,sans-serif}
+.scr>*{position:absolute}
+.scr-time{left:153px;top:62px;font:600 50px Inter,sans-serif}
+.scr-island{left:408px;top:41px;width:369px;height:108px;border-radius:54px;background:#000}
+.scr-close{right:72px;top:252px;font:500 40px Inter,sans-serif;color:#8C8CA3}
+.scr-logo{left:495px;top:378px;width:196px;height:172px;overflow:hidden}
+.scr-logo img{width:196px;height:222px;display:block}
+.scr-h{left:0;right:0;top:612px;margin:0;text-align:center;font:600 76px/96px Sora,sans-serif}
+.scr-sub{left:0;right:0;top:835px;margin:0;text-align:center;font:400 45px/62px Inter,sans-serif;color:#8E8EA8}
+.scr-card{left:71px;width:1042px;height:293px;border-radius:52px;background:#201B40;border:2px solid rgba(255,255,255,.06);box-sizing:border-box;overflow:hidden;text-align:center}
+.scr-card b{position:absolute;left:0;right:0;top:70px;font:600 44px Sora,sans-serif}
+.scr-card strong{position:absolute;left:0;right:0;top:134px;font:700 68px Sora,sans-serif}
+.scr-card .st{position:absolute;background:#9C8662;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+.scr-card .moon{position:absolute;left:68px;top:78px;width:86px;height:86px;border-radius:50%;box-shadow:-18px 12px 0 0 #7A6A66;background:transparent;transform:rotate(-20deg)}
+.scr-card.best{top:1732px;height:428px;border:7px solid #F2D08A;background:linear-gradient(120deg,#4A3EA6,#33286F);box-shadow:0 0 70px rgba(242,208,138,.28)}
+.scr-card.best .cl{position:absolute;border-radius:999px;background:rgba(255,255,255,.17)}
+.scr-card.best b{font-size:46px}
+.scr-card.best em{position:absolute;left:0;right:0;top:288px;font:500 38px Inter,sans-serif;font-style:normal;color:#F2D08A}
+.scr .badge{left:477px;top:1715px;width:231px;height:53px;box-sizing:border-box;background:#F2D08A;color:#1B1233;font:600 37px/53px Sora,sans-serif;text-align:center;border-radius:27px}
+.scr-restore{left:0;right:0;top:2224px;text-align:center;font:500 42px Inter,sans-serif;color:#A9A9BF}
