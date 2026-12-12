@@ -15,7 +15,7 @@ Each page's layout styles are written inline in its HTML. The small script at th
 
 ## Before you publish
 
-1. **Order form link:** in `app-reviews.html`, find `[ADD GOOGLE FORM LINK TO THIS BUTTON]`. Put your Google Form link in the `href="#"` of the "Open the order form" button just above it. Then delete the placeholder line.
+1. **Order form link:** already set. To change it, edit the `href` of the "Open the order form" button in `app-reviews.html`.
 2. **Prices or delivery times:** edit the `pk` list near the bottom of `app-reviews.html`.
 
 ## Deploy (free)
