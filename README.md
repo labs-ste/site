@@ -14,7 +14,7 @@ Layout styles are written inline in each HTML file. The script at the bottom of 
 
 ## Payments (Stripe Payment Links)
 
-Each package button goes to a Stripe Payment Link. They live in the `BUY` object near the bottom of `app-reviews.html` and in the three buttons in the "Ready when you are" section. To change a price, create a new link in the Stripe dashboard, paste its URL in both places, and deactivate the old link.
+There are two packages, a $40 UX review and a redesign from $250. Each button goes to a Stripe Payment Link. They live in the `BUY` object near the bottom of `app-reviews.html` and in the two buttons in the "Ready when you are" section. To change a price, create a new link in the Stripe dashboard, paste its URL in both places, and deactivate the old link.
 
 ## Deploy
 
