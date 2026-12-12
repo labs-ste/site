@@ -35,38 +35,55 @@
 </div>
 </div>
 
-<div class="rise" style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: center; gap: 20px; animation-delay: .35s">
-<div style="animation: float 6s ease-in-out infinite">
-<div aria-hidden="true" style="position: relative; width: 236px; height: 470px; border-radius: 40px; background: #1A1E26; padding: 9px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.12)">
-<div style="position: relative; overflow: hidden; width: 100%; height: 100%; border-radius: 32px; background: #F5F6F8; padding: 40px 18px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<div style="height: 13px; width: 62%; border-radius: 7px; background: #0A0C10; transition: outline-color .3s" data-h="hl2"></div>
-<div style="height: 8px; width: 84%; border-radius: 4px; background: #D5D9E0"></div>
-<div style="height: 108px; border-radius: 16px; background: #DFF4FB"></div>
-<div style="display: flex; flex-direction: column; gap: 10px; border-radius: 12px; transition: outline-color .3s" data-h="hl1">
-<div style="height: 44px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E1E4EA"></div>
-<div style="height: 44px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E1E4EA"></div>
-</div>
-<div style="flex: 1"></div>
-<div style="height: 44px; border-radius: 12px; background: #0A0C10; transition: outline-color .3s" data-h="hl0"></div>
-<div style="position: absolute; left: 0; right: 0; height: 60px; background: linear-gradient(rgba(76,201,240,0), rgba(76,201,240,0.18), rgba(76,201,240,0)); animation: scan 3.2s linear infinite"></div>
-</div>
-</div>
-</div>
-<div style="width: 100%; max-width: 320px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.04); border-radius: 18px; padding: 18px 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; align-items: center; justify-content: space-between">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4CC9F0">review.note[<span data-t="noteNum"></span>]</span>
-<div role="group" aria-label="Review notes" style="display: flex; gap: 4px">
-
-<button type="button" data-al="d0Label" data-click="d0Pick" style="width: 32px; height: 32px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center"><span style="width: 8px; height: 8px; border-radius: 50%; transition: background .3s" data-h="d0Dot"></span></button>
-
-<button type="button" data-al="d1Label" data-click="d1Pick" style="width: 32px; height: 32px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center"><span style="width: 8px; height: 8px; border-radius: 50%; transition: background .3s" data-h="d1Dot"></span></button>
-
-<button type="button" data-al="d2Label" data-click="d2Pick" style="width: 32px; height: 32px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center"><span style="width: 8px; height: 8px; border-radius: 50%; transition: background .3s" data-h="d2Dot"></span></button>
-
+<div class="rise" style="flex: 1 1 300px; display: flex; justify-content: center; animation-delay: .35s">
+<div role="img" aria-label="An app screen with three review notes pinned to it: a vague button label, a tap target that is too small, and an icon with no label" style="position: relative; animation: float 6s ease-in-out infinite; padding: 8px 0">
+<!-- phone -->
+<div aria-hidden="true" style="position: relative; width: 248px; height: 500px; border-radius: 42px; background: #1A1E26; padding: 9px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 90px rgba(76,201,240,0.14)">
+<div style="position: relative; overflow: hidden; width: 100%; height: 100%; border-radius: 34px; background: #F5F6F8; padding: 40px 16px 0; box-sizing: border-box; color: #0A0C10">
+<span style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 70px; height: 20px; border-radius: 10px; background: #0A0C10"></span>
+<span style="position: absolute; top: 12px; left: 22px; font-family: Inter, sans-serif; font-size: 11px; font-weight: 600">9:41</span>
+<span style="position: absolute; top: 15px; right: 22px; width: 20px; height: 10px; border-radius: 3px; border: 1.5px solid #0A0C10; box-sizing: border-box"></span>
+<p style="margin: 0; font-size: 11px; color: #6B7380">Good morning</p>
+<p style="margin: 0 0 12px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em">Today</p>
+<!-- progress card -->
+<div style="background: #0A0C10; color: #F2F4F7; border-radius: 18px; padding: 14px; display: flex; align-items: center; gap: 12px">
+<svg width="54" height="54" viewBox="0 0 54 54" style="flex: none"><circle cx="27" cy="27" r="22" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="6"/><circle cx="27" cy="27" r="22" fill="none" stroke="#4CC9F0" stroke-width="6" stroke-linecap="round" stroke-dasharray="92 138" transform="rotate(-90 27 27)"/></svg>
+<div style="flex: 1; min-width: 0">
+<p style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">4 of 6 done</p>
+<p style="margin: 0 0 8px; font-size: 10px; color: #9BA3AF">Daily goal</p>
+<span style="position: relative; display: inline-block; background: #4CC9F0; color: #0A0C10; font-size: 10px; font-weight: 600; padding: 5px 14px; border-radius: 999px">Go</span>
 </div>
 </div>
-<p style="margin: 0; font-family: Sora, sans-serif; font-size: 17px; font-weight: 600; line-height: 1.35"><span data-t="noteTitle"></span></p>
-<p style="margin: 0; font-size: 14px; color: #9BA3AF"><span data-t="noteFix"></span></p>
+<p style="margin: 14px 0 8px; font-size: 11px; font-weight: 600; color: #6B7380">Up next</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 14px; padding: 9px 10px">
+<span style="width: 30px; height: 30px; border-radius: 50%; background: #DFF4FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">Morning walk</span><span style="display: block; font-size: 10px; color: #6B7380">20 min · 8:00</span></span>
+<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#9BA3AF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 5l7 7-7 7"/></svg>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 14px; padding: 9px 10px">
+<span style="width: 30px; height: 30px; border-radius: 50%; background: #DFF4FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">Read 10 pages</span><span style="display: block; font-size: 10px; color: #6B7380">Evening · 9:00</span></span>
+<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#9BA3AF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 5l7 7-7 7"/></svg>
+</div>
+</div>
+<!-- tab bar -->
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 58px; background: #FFFFFF; border-top: 1px solid #E1E4EA; display: flex; align-items: center; justify-content: space-around; padding: 0 10px 6px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v10H3z"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+</div>
+</div>
+</div>
+<!-- numbered pins on the phone -->
+<span aria-hidden="true" class="pin" style="top: 172px; left: 154px">1</span>
+<span aria-hidden="true" class="pin" style="top: 320px; right: 20px; animation-delay: 1s">2</span>
+<span aria-hidden="true" class="pin" style="bottom: 56px; left: 141px; animation-delay: 2s">3</span>
+<!-- review notes that appear one at a time -->
+<div aria-hidden="true" class="callout" style="top: 76px; right: -30px"><span>01</span>Name the action, not “Go”.</div>
+<div aria-hidden="true" class="callout" style="top: 382px; left: -30px; animation-delay: 3s"><span>02</span>Rows need 44 pt to tap.</div>
+<div aria-hidden="true" class="callout" style="top: 382px; right: -30px; animation-delay: 6s"><span>03</span>Add labels to icons.</div>
 </div>
 </div>
 </div>
@@ -133,46 +150,5 @@
 </footer>
 
 </div>
-<script>
-function mount(compute){
-  var base=new WeakMap();
-  function render(){
-    var v=compute();
-    document.querySelectorAll('[data-h]').forEach(function(el){
-      if(!base.has(el)) base.set(el, el.getAttribute('style')||'');
-      var extra=el.dataset.h.split(' ').map(function(k){return v[k]||'';}).join('; ');
-      el.setAttribute('style', base.get(el)+'; '+extra);
-    });
-    document.querySelectorAll('[data-t]').forEach(function(el){ var t=v[el.dataset.t]; if(el.textContent!==String(t)) el.textContent=t; });
-    document.querySelectorAll('[data-ap]').forEach(function(el){ el.setAttribute('aria-pressed', v[el.dataset.ap]); });
-    document.querySelectorAll('[data-al]').forEach(function(el){ el.setAttribute('aria-label', v[el.dataset.al]); });
-    return v;
-  }
-  document.addEventListener('click', function(e){
-    var el=e.target.closest('[data-click]'); if(!el) return;
-    var v=compute(); var fn=v[el.dataset.click]; if(fn) fn();
-  });
-  return render;
-}
-
-var state={note:0};
-var notes=[
- {title:'The main button just says \u201cSubmit\u201d.', fix:'Name the action instead, like \u201cCreate account\u201d.'},
- {title:'The list rows are hard to tap.', fix:'Give every tap target at least 44 \u00d7 44 points.'},
- {title:'Three different fonts on one screen.', fix:'Use one typeface in two weights.'}];
-var timer;
-function restart(){ clearInterval(timer); timer=setInterval(function(){ state.note=(state.note+1)%3; render(); },3200); }
-function compute(){
-  var n=state.note, on='outline: 2px solid #4CC9F0; outline-offset: 4px', off='outline: 2px solid rgba(76,201,240,0); outline-offset: 4px';
-  var v={noteNum:(n+1)+'/3', noteTitle:notes[n].title, noteFix:notes[n].fix, hl0:n===0?on:off, hl1:n===1?on:off, hl2:n===2?on:off};
-  for(var i=0;i<3;i++){ (function(i){
-    v['d'+i+'Label']='Show review note '+(i+1);
-    v['d'+i+'Dot']= i===n?'background: #4CC9F0':'background: rgba(255,255,255,0.25)';
-    v['d'+i+'Pick']=function(){ state.note=i; restart(); render(); };
-  })(i); }
-  return v;
-}
-var render=mount(compute); render(); restart();
-</script>
 </body>
 </html>
