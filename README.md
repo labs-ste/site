@@ -2,35 +2,20 @@
 
 A plain static website: no frameworks and no build step. Open `index.html` in a browser to preview it.
 
-## Files
-
 | File | What it is |
 |---|---|
 | `index.html` | Home page |
-| `app-reviews.html` | App Reviews page (typing headline, before/after switch, price builder) |
+| `app-reviews.html` | App Reviews page: pricing, Buy buttons, how it works |
+| `thanks.html` | Page buyers land on after paying |
 | `styles.css` | Shared animations and hover effects |
 | `favicon.svg` | Browser tab icon |
 
-Each page's layout styles are written inline in its HTML. The small script at the bottom of each page runs the animations and the price calculator.
+Layout styles are written inline in each HTML file. The script at the bottom of `app-reviews.html` runs the animations and the package picker.
 
-## Before you publish
+## Payments (Stripe Payment Links)
 
-1. **Order form link:** already set. To change it, edit the `href` of the "Open the order form" button in `app-reviews.html`.
-2. **Prices or delivery times:** edit the `pk` list near the bottom of `app-reviews.html`.
+Each package button goes to a Stripe Payment Link. They live in the `BUY` object near the bottom of `app-reviews.html` and in the three buttons in the "Ready when you are" section. To change a price, create a new link in the Stripe dashboard, paste its URL in both places, and deactivate the old link.
 
-## Deploy (free)
+## Deploy
 
-**Easiest: Netlify Drop**
-1. Go to app.netlify.com/drop.
-2. Drag this whole folder onto the page.
-3. You get a live link right away. Sign up (free) to keep it and to connect a custom domain later.
-
-**GitHub Pages**
-1. Create a new public repository on GitHub, for example `stelabs`.
-2. Upload all the files in this folder (Add file › Upload files), then commit.
-3. Go to Settings › Pages, set Source to "Deploy from a branch", pick `main` and `/ (root)`, then save.
-4. After a minute your site is live at `https://<your-username>.github.io/stelabs/`.
-
-## Custom domain
-
-After you buy a domain (for example `stelabs.dev`), add it in Netlify (Domain settings) or GitHub Pages (Settings › Pages › Custom domain), then follow the DNS steps they show.
+Pushing to `main` on GitHub redeploys the site through GitHub Pages in a minute or two.
