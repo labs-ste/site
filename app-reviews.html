@@ -91,17 +91,17 @@
 <li><button type="button" data-click="go0" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st0">
 <span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); padding: 16px; display: flex; flex-direction: column; gap: 8px"><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; width: 64px; border-radius: 5px; background: #4CC9F0"></span></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_01</span>
-<span>Fill in the order form.</span>
+<span>Pick a package and pay securely with Stripe.</span>
 </button></li>
 <li><button type="button" data-click="go1" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st1">
 <span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); padding: 16px; display: flex; align-items: center"><span style="width: 100%; border: 1px solid rgba(127,140,160,0.5); border-radius: 8px; padding: 8px 10px; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 10px"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">tester@…</span><span style="flex: none; background: #4CC9F0; color: #0A0C10; border-radius: 10px; padding: 1px 7px">invited</span></span></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_02</span>
-<span>After you submit the form, I'll send you the address to add as a tester in TestFlight or Google Play internal testing.</span>
+<span>After you pay, I'll email you the address to add as a tester in TestFlight or Google Play internal testing.</span>
 </button></li>
 <li><button type="button" data-click="go2" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st2">
 <span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); display: flex; align-items: center; justify-content: center"><span style="border: 1px solid rgba(127,140,160,0.5); border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; font-family: 'JetBrains Mono', monospace; font-size: 11px"><span style="opacity: 0.7">invoice</span><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px">$<span data-t="total"></span>.00</span><span style="align-self: flex-start; background: #4CC9F0; color: #0A0C10; border-radius: 10px; padding: 1px 7px">paid</span></span></span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_03</span>
-<span>Pay the Wise invoice. Testing starts once it's paid.</span>
+<span>I email you a receipt. Testing starts as soon as you've paid.</span>
 </button></li>
 <li><button type="button" data-click="go3" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st3">
 <span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); display: flex; align-items: center; justify-content: center"><span style="width: 76px; height: 92px; box-sizing: border-box; border: 1px solid rgba(127,140,160,0.5); border-radius: 6px; padding: 10px 8px; display: flex; flex-direction: column; gap: 8px"><span style="height: 5px; width: 70%; background: currentColor; opacity: 0.8; border-radius: 3px"></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span></span></span>
@@ -144,31 +144,20 @@
 </button>
 
 </div>
-<div style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column">
-<span style="font-weight: 600">Extra redesigned screens</span>
-<span style="font-size: 14px; color: #4B5260">$20 each</span>
-</div>
-<div style="display: flex; align-items: center; gap: 6px">
-<button type="button" aria-label="Fewer extra screens" data-click="less" class="pick" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #C9CED8; background: #FFFFFF; color: #0A0C10; font-size: 20px; cursor: pointer">−</button>
-<span aria-live="polite" style="min-width: 44px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 20px"><span data-t="extra"></span></span>
-<button type="button" aria-label="More extra screens" data-click="more" class="pick" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #0A0C10; background: #0A0C10; color: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
-</div>
-</div>
+<p style="margin: 0; font-size: 14px; color: #4B5260">Need more redesigned screens? You can add them for $20 each on the checkout page.</p>
 </div>
 <div style="flex: 1 1 300px; background: #0A0C10; color: #F2F4F7; border-radius: 24px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 32px 32px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4CC9F0">order.summary</span>
 <div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA3AF">
 <div style="display: flex; justify-content: space-between; gap: 12px"><span>package</span><span style="color: #F2F4F7; text-align: right"><span data-t="sumPkg"></span></span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>extra_screens</span><span style="color: #F2F4F7"><span data-t="extra"></span></span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px"><span>delivery</span><span style="color: #F2F4F7"><span data-t="delivery"></span></span></div>
 </div>
 <div style="border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; align-items: baseline; justify-content: space-between">
 <span style="font-size: 14px; color: #9BA3AF">Total</span>
 <span aria-live="polite" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 44px; line-height: 1">$<span data-t="total"></span></span>
 </div>
-<a href="#order" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 14px 22px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Order this review</a>
-<span style="font-size: 13px; color: #9BA3AF; text-align: center">Paid by Wise invoice</span>
+<a href="#" data-href="buyHref" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 14px 22px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Buy this review</a>
+<span style="font-size: 13px; color: #9BA3AF; text-align: center">Secure checkout by Stripe</span>
 </div>
 </div>
 </div>
@@ -178,8 +167,13 @@
 <div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4CC9F0">// start</span>
 <h2 id="order-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">Ready when you are.</h2>
-<p style="margin: 0; color: #9BA3AF">The order form takes about five minutes. Have a custom project instead? Use the same form and tell me about it.</p>
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScUs2K4T6B3ZAq68WHe6-GD5IZbYlt9GDeCWDGHh9QpFG_UeQ/viewform" target="_blank" rel="noopener" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Open the order form</a>
+<p style="margin: 0; color: #9BA3AF; max-width: 560px">Checkout takes about two minutes. You'll enter your app name and your TestFlight or store link on the payment page.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03" class="btn" data-buy="one" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">One platform · $40</a>
+<a href="https://buy.stripe.com/5kQcN57wKatHcQg4ir3ks04" class="btn" data-buy="both" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">iOS and Android · $75</a>
+<a href="https://buy.stripe.com/cNieVddV88lz03udT13ks05" class="btn" data-buy="redesign" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Report + 3 redesigns · $90</a>
+</div>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScUs2K4T6B3ZAq68WHe6-GD5IZbYlt9GDeCWDGHh9QpFG_UeQ/viewform" target="_blank" rel="noopener" class="btn ghost" style="text-decoration: none; font-weight: 600; padding: 12px 20px; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Custom project? Tell me about it</a>
 </div>
 </section>
 
@@ -197,6 +191,7 @@ function mount(compute){
     });
     document.querySelectorAll('[data-t]').forEach(function(el){ var t=v[el.dataset.t]; if(el.textContent!==String(t)) el.textContent=t; });
     document.querySelectorAll('[data-ap]').forEach(function(el){ el.setAttribute('aria-pressed', v[el.dataset.ap]); });
+    document.querySelectorAll('[data-href]').forEach(function(el){ el.setAttribute('href', v[el.dataset.href]); });
     document.querySelectorAll('[data-al]').forEach(function(el){ el.setAttribute('aria-label', v[el.dataset.al]); });
     return v;
   }
@@ -209,17 +204,22 @@ function mount(compute){
 
 var state={hook:0, chars:0, after:true, pkg:0, extra:0, step:0, manualView:false, manualStep:false};
 var hooks=[['Your app works. ','Your users just can\u2019t find anything.'],['Every confused tap is ','a user you\u2019re about to lose.']];
+/* STRIPE PAYMENT LINKS (live). To change a price, make a new link in Stripe and paste it here and in the three buttons in the order section. */
+var BUY={
+ one:'https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03',
+ both:'https://buy.stripe.com/5kQcN57wKatHcQg4ir3ks04',
+ redesign:'https://buy.stripe.com/cNieVddV88lz03udT13ks05'};
 var pk=[
- {code:'pkg_01', price:'$40', title:'One platform', detail:'iOS or Android report', cost:40, label:'One platform'},
- {code:'pkg_02', price:'$75', title:'iOS and Android', detail:'One report for both', cost:75, label:'iOS + Android'},
- {code:'pkg_03', price:'$90', title:'Report + 3 redesigns', detail:'3 redesigned screens', cost:90, label:'Report + 3 redesigns'}];
+ {code:'pkg_01', price:'$40', title:'One platform', detail:'iOS or Android report', cost:40, label:'One platform', link:BUY.one},
+ {code:'pkg_02', price:'$75', title:'iOS and Android', detail:'One report for both', cost:75, label:'iOS + Android', link:BUY.both},
+ {code:'pkg_03', price:'$90', title:'Report + 3 redesigns', detail:'3 redesigned screens', cost:90, label:'Report + 3 redesigns', link:BUY.redesign}];
 function compute(){
   var s=state;
   var onBtn='background: #4CC9F0; color: #0A0C10', offBtn='background: transparent; color: #9BA3AF';
   var shown='opacity: 1; transform: none', hidden='opacity: 0; transform: scale(0.97)';
   var dark='background: #0A0C10; color: #F2F4F7; border: 1px solid #0A0C10', light='background: #FFFFFF; color: #0A0C10; border: 1px solid #E1E4EA';
   var hk=hooks[s.hook], nA=Math.min(s.chars,hk[0].length);
-  var designs=s.pkg===2||s.extra>0;
+  var designs=s.pkg===2;
   var v={
     typedA:hk[0].slice(0,nA), typedB:hk[1].slice(0,Math.max(0,s.chars-hk[0].length)),
     beforeOn:s.after?'false':'true', afterOn:s.after?'true':'false',
@@ -228,12 +228,10 @@ function compute(){
     caption:s.after?'build: after \u2014 clear layout, obvious next step':'build: before \u2014 users can\u2019t tell what matters',
     showBefore:function(){ s.after=false; s.manualView=true; render(); },
     showAfter:function(){ s.after=true; s.manualView=true; render(); },
-    extra:s.extra,
-    less:function(){ s.extra=Math.max(0,s.extra-1); render(); },
-    more:function(){ s.extra=Math.min(10,s.extra+1); render(); },
     sumPkg:pk[s.pkg].label,
     delivery:designs?'5\u20136 business days':'3\u20134 business days',
-    total:pk[s.pkg].cost+s.extra*20,
+    total:pk[s.pkg].cost,
+    buyHref:pk[s.pkg].link,
     progress:'width: '+((s.step+1)*25)+'%'
   };
   pk.forEach(function(p,i){
