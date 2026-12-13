@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STE Labs — Home</title>
-<meta name="description" content="STE Labs makes mobile and web apps easy to use: UI/UX reviews for iOS and Android apps.">
+<title>STE Labs — UX and UI reviews and redesigns for mobile apps</title>
+<meta name="description" content="UX and UI reviews and full redesigns for iOS and Android apps. Find out where users get lost and what should go where. From $40.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,33 +14,23 @@
 <body>
 <div style="width: 100%; background: transparent; color: #F2F4F7; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
-<header style="position: relative; z-index: 2; max-width: 1160px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255,255,255,0.08)">
+<header style="max-width: 1160px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255,255,255,0.08)">
 <a href="index.html" style="position: relative; display: flex; align-items: center; gap: 10px; text-decoration: none">
 <svg aria-hidden="true" width="38" height="38" viewBox="0 0 120 120" style="flex: none"><rect x="6" y="6" width="108" height="108" rx="26" fill="#2563EB"/><path d="M18 48L34 60L18 72" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="50" y="78" width="30" height="9" rx="3" fill="#fff"/></svg>
 <span aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 19px; letter-spacing: 0.04em; color: #F2F4F7; display: inline-flex; align-items: center">STE<span style="color: #3B82F6">_</span>LABS<span style="width: 9px; height: 19px; margin-left: 6px; border-radius: 2px; background: #2563EB; animation: blink 1.1s steps(1) infinite"></span></span>
 <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">STE Labs home</span>
 </a>
-<a href="app-reviews.html" class="btn ghost" style="text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 18px; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; flex: none">App reviews</a>
+<div style="display: flex; align-items: center; gap: 22px"><a class="navlink" href="#how">How it works</a><a class="navlink" href="#pricing">Pricing</a><a href="#order" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 18px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; flex: none">Order</a></div>
 </header>
 
-<section style="position: relative; overflow: hidden; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 64px 64px">
-<div style="max-width: 1160px; margin: 0 auto; padding: clamp(56px, 9vw, 120px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<p class="rise" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #4CC9F0; display: flex; align-items: center; gap: 10px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #60A5FA; animation: ping 2s infinite"></span>ui/ux studio — taking new projects</p>
-<h1 class="rise" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(40px, 6.4vw, 76px); line-height: 1.04; letter-spacing: -0.035em; animation-delay: .1s">Software that looks professional and is <span class="gt" style="font-weight: 600">easy to use.</span></h1>
-<p class="rise" style="margin: 0; max-width: 520px; font-size: clamp(17px, 2vw, 19px); color: #9BA3AF; animation-delay: .2s">I review iOS and Android apps, recommend the UX changes, or redesign them from the ground up, so the people using them always know where to look and what to do next.</p>
-<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .3s">
-<a href="app-reviews.html" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Get an app review · from $40</a>
-<a href="app-reviews.html#pricing" class="btn ghost" style="text-decoration: none; font-weight: 600; padding: 15px 26px; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">See pricing</a>
-</div>
-</div>
-
-<div class="rise" style="flex: 1 1 300px; display: flex; justify-content: center; animation-delay: .35s">
-<div role="img" aria-label="An app screen with three review notes pinned to it: a vague button label, a tap target that is too small, and an icon with no label" style="position: relative; animation: float 6s ease-in-out infinite; padding: 8px 0">
+<section class="hero" style="position: relative; overflow: hidden; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 64px 64px, 64px 64px">
+<div class="hero-bg" aria-hidden="true"><div class="hero-float"><div class="hero-tilt">
+<div style="position: relative">
 <!-- phone -->
 <div aria-hidden="true" style="position: relative; width: 248px; height: 500px; border-radius: 42px; background: #1A1E26; padding: 9px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 20px 50px rgba(0,0,0,0.45)">
 <div style="position: relative; overflow: hidden; width: 100%; height: 100%; border-radius: 34px; background: #F5F6F8; padding: 40px 16px 0; box-sizing: border-box; color: #0A0C10">
 <span style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 70px; height: 20px; border-radius: 10px; background: #0A0C10"></span>
+<span style="position: absolute; left: 0; right: 0; top: -10%; height: 2px; z-index: 4; background: #60A5FA; animation: scan 3.4s linear infinite"></span>
 <span style="position: absolute; top: 12px; left: 22px; font-family: Inter, sans-serif; font-size: 11px; font-weight: 600">9:41</span>
 <span style="position: absolute; top: 15px; right: 22px; width: 20px; height: 10px; border-radius: 3px; border: 1.5px solid #0A0C10; box-sizing: border-box"></span>
 <p style="margin: 0; font-size: 11px; color: #7C8595">Good morning</p>
@@ -85,7 +75,18 @@
 <div aria-hidden="true" class="callout k2" style="top: 382px; left: -30px; animation-delay: 3s"><span>02</span>Rows need 44 pt to tap.</div>
 <div aria-hidden="true" class="callout k3" style="top: 382px; right: -30px; animation-delay: 6s"><span>03</span>Add labels to icons.</div>
 </div>
+</div></div></div><div class="hero-scrim"></div>
+<div style="position: relative; z-index: 2; max-width: 1160px; margin: 0 auto; padding: clamp(56px, 9vw, 112px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p class="rise" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #4CC9F0; display: flex; align-items: center; gap: 10px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #4CC9F0; animation: ping 2s infinite"></span>ui/ux studio — app reviews and redesigns</p>
+<h1 class="rise" style="position: relative; margin: 0; min-height: 4.2em; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.035em; animation-delay: .1s"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Your app works. Your users just can’t find anything.</span><span aria-hidden="true"><span data-t="typedA"></span><span class="gt" style="font-weight: 600"><span data-t="typedB"></span></span><span style="display: inline-block; width: 0.08em; height: 0.9em; margin-left: 0.06em; vertical-align: -0.08em; background: #60A5FA; animation: blink 1s steps(1) infinite"></span></span></h1>
+<p class="rise" style="margin: 0; max-width: 520px; font-size: clamp(17px, 2vw, 19px); color: #9BA3AF; animation-delay: .2s">I find exactly where people get lost in your app, then show you what should go where, so every screen makes sense on the first try. Every fix follows Apple’s and Google’s rules.</p>
+<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .3s">
+<a href="#order" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Order a review</a>
+<a href="#pricing" class="btn ghost" style="text-decoration: none; font-weight: 600; padding: 15px 26px; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Build your price</a>
 </div>
+</div>
+
 </div>
 </section>
 
@@ -96,59 +97,269 @@
 </div>
 </div>
 
-<section aria-label="Highlights"><div class="wrap" style="padding-bottom: 24px"><div class="grid">
-<div class="glass reveal" style="--c:#3B82F6"><div class="stat gt">$40</div><p>UX review of your whole app, iOS and Android.</p></div>
-<div class="glass reveal" style="--c:#34D399"><div class="stat gt">From $250</div><p>A complete redesign of your app.</p></div>
-<div class="glass reveal" style="--c:#EC4899"><div class="stat gt">Pros + cons</div><p>What already works and what doesn't.</p></div>
-<div class="glass reveal" style="--c:#FBBF24"><div class="stat gt">Store-safe</div><p>Every fix follows Apple and Google rules.</p></div>
-</div></div></section>
+<section id="how" class="how" aria-labelledby="how-h" style="background: #1A1D23; color: #F2F4F7">
+<div class="how-track">
+<div class="how-stick">
+<canvas class="how-bg" aria-hidden="true"></canvas>
+<div class="how-inner">
+<div class="how-head">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #047857">// process</span>
+<h2 id="how-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">How it works</h2>
+</div>
+<div role="tablist" aria-label="Choose a package" class="how-tabs">
+<button type="button" role="tab" id="how-review-tab" aria-controls="how-review-panel" aria-selected="true" tabindex="0" class="how-tab pick">UX and UI review</button>
+<button type="button" role="tab" id="how-redesign-tab" aria-controls="how-redesign-panel" aria-selected="false" tabindex="-1" class="how-tab pick">Full redesign</button>
+</div>
+</div>
+<div class="how-dots" aria-label="Steps"><span class="how-line" aria-hidden="true"><span class="how-fill"></span></span><button type="button" class="how-dot" data-step="0" aria-label="Step 1 of 4">1</button><button type="button" class="how-dot" data-step="1" aria-label="Step 2 of 4">2</button><button type="button" class="how-dot" data-step="2" aria-label="Step 3 of 4">3</button><button type="button" class="how-dot" data-step="3" aria-label="Step 4 of 4">4</button></div>
+<div role="tabpanel" id="how-review-panel" aria-labelledby="how-review-tab" tabindex="0" style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4B5260">$40 · whole app, iOS and Android · report in 3–4 business days</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Order and share your app</h3><ul class="pts"><li>Pay at checkout</li><li>Enter your app name and a TestFlight, Google Play testing or store link</li><li>I email you the tester address within one business day</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #047857">step_02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">The UX check</h3><ul class="pts"><li>I use your app like a first-time user</li><li>I finish the main tasks and note where I hesitate</li><li>Covers onboarding, navigation, labels, errors and empty states</li><li>Checked against Nielsen’s 10 usability heuristics</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #BE185D">step_03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">The UI check</h3><ul class="pts"><li>Layout, spacing and visual hierarchy</li><li>Text size and contrast</li><li>Tap target sizes</li><li>Consistency between screens</li><li>Apple and Google store guidelines</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #B45309">step_04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your report</h3><ul class="pts"><li>Delivered by email in 3–4 business days</li><li>Every issue lists the screen, why it trips people up, a severity rating and a fix</li><li>Top three fixes come first</li></ul></li>
+</ol>
+</div>
+<div role="tabpanel" id="how-redesign-panel" aria-labelledby="how-redesign-tab" tabindex="0" hidden style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4B5260">From $250 · whole app · ready in 1 week to 10 days</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Order and tell me what you need</h3><ul class="pts"><li>Pay at checkout and share your app link</li><li>Use the notes box to name the screens or flows that matter most</li><li>If your app needs more than the $250 covers, I confirm the price before I begin</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #047857">step_02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Review what you have</h3><ul class="pts"><li>I run the same UX and UI check first</li><li>So the redesign fixes real problems</li><li>I note what already works so we keep it</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #BE185D">step_03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Redesign the screens</h3><ul class="pts"><li>New layout, hierarchy and flow</li><li>Consistent styles across screens</li><li>Follows Apple and Google design guidelines so it holds up in store review</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #B45309">step_04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Delivery and walkthrough</h3><ul class="pts"><li>Redesigned screens by email in 1 week to 10 days</li><li>A pros and cons list of what worked and what didn’t</li><li>The reason behind each change</li></ul></li>
+</ol>
+</div>
+<p class="how-hint" aria-hidden="true">Keep scrolling to see the next step</p>
+</div>
+</div>
+</div>
+</section>
 
-<section aria-labelledby="how-h"><div class="wrap">
-<p class="kicker">// process</p><h2 id="how-h" class="h2" style="margin-bottom: 40px">Four steps. <b class="gt">No forms.</b></h2>
-<div class="grid">
-<div class="glass reveal" style="--c:#22D3EE"><span class="num">01</span><h3>Pick and pay</h3><p>Choose a package and pay securely with Stripe.</p></div>
-<div class="glass reveal" style="--c:#34D399"><span class="num">02</span><h3>Add me as a tester</h3><p>After you pay, I email you the address to add in TestFlight or Google Play.</p></div>
-<div class="glass reveal" style="--c:#EC4899"><span class="num">03</span><h3>I test your app</h3><p>I go through every screen the way a new user would.</p></div>
-<div class="glass reveal" style="--c:#FBBF24"><span class="num">04</span><h3>Get your results</h3><p>Recommended UX changes by email, top three first. Redesigns include pros and cons.</p></div>
-</div></div></section>
+<section id="pricing" aria-labelledby="pricing-h" style="background: #F5F6F8; color: #0A0C10; border-top: 1px solid #E1E4EA">
+<div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #BE185D">// pricing</span>
+<h2 id="pricing-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">Pick your package</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div role="group" aria-label="Package" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
 
-<section aria-labelledby="faq-h"><div class="wrap" style="max-width: 820px"><p class="kicker">// faq</p><h2 id="faq-h" class="h2" style="margin-bottom: 32px">Quick <b class="gt">answers</b></h2>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<details class="faq reveal"><summary>What do I get?</summary><p>The $40 review gives you a written list of what needs work and why, with recommended UX changes and the top three fixes first. The full redesign, from $250, redesigns your app and adds a pros and cons list of what already works and what doesn't.</p></details>
-<details class="faq reveal"><summary>What do you need from me?</summary><p>Your app name and a TestFlight or store link, entered on the payment page. After you pay, I email you an address to add as a tester.</p></details>
-<details class="faq reveal"><summary>Does it work for iOS and Android?</summary><p>Yes. The $40 review covers your whole app on both platforms, since they are the same app. Your TestFlight or store link is all I need to get started.</p></details>
-<details class="faq reveal"><summary>How much is a redesign?</summary><p>Redesigns start at $250. If your app needs more work than that, I'll confirm the price with you before I begin.</p></details>
-<details class="faq reveal"><summary>Will the fixes follow App Store rules?</summary><p>Yes. Every recommendation is checked against Apple's and Google's guidelines.</p></details>
-</div></div></section>
+<button type="button" aria-pressed="false" data-ap="p0On" data-click="p0Pick" class="pick" style="text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-height: 180px" data-h="p0Style">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7"><span data-t="p0Code"></span></span>
+<span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1"><span data-t="p0Price"></span></span>
+<span style="font-weight: 600; font-size: 16px"><span data-t="p0Title"></span></span>
+<span style="font-size: 14px; opacity: 0.72"><span data-t="p0Detail"></span></span>
+</button>
 
-<section aria-labelledby="cta-h"><div class="wrap" style="padding-top: 24px"><div class="panel reveal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px">
-<div style="flex: 1 1 340px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
-<p class="kicker" style="color: #BFDBFE; margin: 0">// ready_when_you_are</p>
-<h2 id="cta-h" class="h2" style="color: #fff">Find out what's <b>confusing your users.</b></h2>
-<p style="margin: 0; max-width: 460px; color: rgba(255,255,255,.88); font-size: 18px">Pay once, send me a test link, and get a clear list of what to fix and why. Reviews are $40 and redesigns start at $250.</p>
+<button type="button" aria-pressed="false" data-ap="p1On" data-click="p1Pick" class="pick" style="text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-height: 180px" data-h="p1Style">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7"><span data-t="p1Code"></span></span>
+<span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1"><span data-t="p1Price"></span></span>
+<span style="font-weight: 600; font-size: 16px"><span data-t="p1Title"></span></span>
+<span style="font-size: 14px; opacity: 0.72"><span data-t="p1Detail"></span></span>
+</button>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4B5260">The redesign starts at $250. If your app needs more work than that, I'll confirm the price with you before I begin.</p>
+</div>
+<div style="flex: 1 1 300px; background: #0A0C10; color: #F2F4F7; border-radius: 24px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 32px 32px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4CC9F0">order.summary</span>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA3AF">
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>package</span><span style="color: #F2F4F7; text-align: right"><span data-t="sumPkg"></span></span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>delivery</span><span style="color: #F2F4F7"><span data-t="delivery"></span></span></div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; align-items: baseline; justify-content: space-between">
+<span style="font-size: 14px; color: #9BA3AF">Total</span>
+<span aria-live="polite" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 44px; line-height: 1">$<span data-t="total"></span></span>
+</div>
+<a href="https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03" data-href="buyHref" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 14px 22px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Buy now</a>
+<span style="font-size: 13px; color: #9BA3AF; text-align: center">Secure checkout by Stripe</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="order" aria-labelledby="order-h" style="background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 64px 64px">
+<div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4CC9F0">// start</span>
+<h2 id="order-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">Ready when you are.</h2>
+<p style="margin: 0; color: #9BA3AF; max-width: 560px">Checkout takes about two minutes. You'll enter your app name and your TestFlight or store link on the payment page.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="app-reviews.html#order" class="btn" style="text-decoration: none; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Get started</a>
-<a href="app-reviews.html#pricing" class="btn out" style="text-decoration: none; font-weight: 600; color: #fff; padding: 15px 26px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">See pricing</a>
+<a href="https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03" class="btn" data-buy="review" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">UX review · $40</a>
+<a href="https://buy.stripe.com/cNi6oH04i1Xb7vW16f3ks07" class="btn" data-buy="redesign" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 15px 26px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Full redesign · from $250</a>
 </div>
 </div>
-<div aria-hidden="true" class="term" style="flex: 1 1 320px">
-<div class="term-bar"><i></i><i></i><i></i><span>ste_labs — review</span></div>
-<div class="term-body">
-<span class="tl" style="animation-delay: 0s"><em>$</em> ste review your-app</span>
-<span class="tl" style="animation-delay: .9s">checking layout ........ <b class="ok">done</b></span>
-<span class="tl" style="animation-delay: 1.8s">checking tap targets ... <b class="warn">fix</b></span>
-<span class="tl" style="animation-delay: 2.7s">checking contrast ...... <b class="warn">fix</b></span>
-<span class="tl" style="animation-delay: 3.6s">checking labels ........ <b class="warn">fix</b></span>
-<span class="tl" style="animation-delay: 4.5s"><em>&gt;</em> report ready, top 3 fixes first<i class="cur"></i></span>
-</div></div>
-</div></div></section>
+</section>
 
-<footer style="border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #9BA3AF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px">
-<span>© 2026 STE Labs</span>
-</div>
-</footer>
 
 </div>
+<script>
+function mount(compute){
+  var base=new WeakMap();
+  function render(){
+    var v=compute();
+    document.querySelectorAll('[data-h]').forEach(function(el){
+      if(!base.has(el)) base.set(el, el.getAttribute('style')||'');
+      var extra=el.dataset.h.split(' ').map(function(k){return v[k]||'';}).join('; ');
+      el.setAttribute('style', base.get(el)+'; '+extra);
+    });
+    document.querySelectorAll('[data-t]').forEach(function(el){ var t=v[el.dataset.t]; if(el.textContent!==String(t)) el.textContent=t; });
+    document.querySelectorAll('[data-ap]').forEach(function(el){ el.setAttribute('aria-pressed', v[el.dataset.ap]); });
+    document.querySelectorAll('[data-href]').forEach(function(el){ el.setAttribute('href', v[el.dataset.href]); });
+    document.querySelectorAll('[data-al]').forEach(function(el){ el.setAttribute('aria-label', v[el.dataset.al]); });
+    return v;
+  }
+  document.addEventListener('click', function(e){
+    var el=e.target.closest('[data-click]'); if(!el) return;
+    var v=compute(); var fn=v[el.dataset.click]; if(fn) fn();
+  });
+  return render;
+}
+
+var state={hook:0, chars:0, after:true, pkg:0, extra:0, step:0, manualView:false, manualStep:false};
+var hooks=[['Your app works. ','Your users just can\u2019t find anything.'],['Every confused tap is ','a user you\u2019re about to lose.']];
+/* STRIPE PAYMENT LINKS (live). To change a price, make a new link in Stripe and paste it here and in the two buttons in the order section. */
+var BUY={
+ review:'https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03',
+ redesign:'https://buy.stripe.com/cNi6oH04i1Xb7vW16f3ks07'};
+var pk=[
+ {code:'review', price:'$40', title:'UX review', detail:'Your whole app, iOS and Android, with recommended UX changes', total:'40', label:'UX review', delivery:'3\u20134 business days', link:BUY.review},
+ {code:'redesign', price:'From $250', title:'Full redesign', detail:'A complete redesign, plus pros and cons of what already works and what doesn\u2019t', total:'250+', label:'Full redesign', delivery:'1 week to 10 days', link:BUY.redesign}];
+function compute(){
+  var s=state;
+  var onBtn='background: #3B82F6; color: #fff', offBtn='background: transparent; color: #9BA3AF';
+  var dotOn='width: 18px; background: #fff', dotOff='width: 6px; background: rgba(255,255,255,0.45)';
+  var shown='opacity: 1; transform: none', hidden='opacity: 0; transform: scale(0.97)';
+  var dark='background: #0A0C10; color: #F2F4F7; border: 1px solid #0A0C10', light='background: #FFFFFF; color: #0A0C10; border: 1px solid #E1E4EA';
+  var hk=hooks[s.hook], nA=Math.min(s.chars,hk[0].length);
+  var v={
+    typedA:hk[0].slice(0,nA), typedB:hk[1].slice(0,Math.max(0,s.chars-hk[0].length)),
+    beforeOn:s.after?'false':'true', afterOn:s.after?'true':'false',
+    beforeBtn:s.after?offBtn:onBtn, afterBtn:s.after?onBtn:offBtn,
+    beforeLayer:s.after?hidden:shown, afterLayer:s.after?shown:hidden,
+    dotBefore:s.after?dotOff:dotOn, dotAfter:s.after?dotOn:dotOff,
+    showBefore:function(){ s.after=false; s.manualView=true; render(); },
+    showAfter:function(){ s.after=true; s.manualView=true; render(); },
+    sumPkg:pk[s.pkg].label,
+    delivery:pk[s.pkg].delivery,
+    total:pk[s.pkg].total,
+    invoice:(s.pkg===1?'250.00':'40.00'),
+    buyHref:pk[s.pkg].link,
+    progress:'width: '+((s.step+1)*25)+'%'
+  };
+  pk.forEach(function(p,i){
+    v['p'+i+'Code']=p.code; v['p'+i+'Price']=p.price; v['p'+i+'Title']=p.title; v['p'+i+'Detail']=p.detail;
+    v['p'+i+'On']=i===s.pkg?'true':'false'; v['p'+i+'Style']=i===s.pkg?dark:light;
+    v['p'+i+'Pick']=function(){ s.pkg=i; render(); };
+  });
+  for(var i=0;i<4;i++){ (function(i){ v['st'+i]=i===s.step?dark:light; v['go'+i]=function(){ s.step=i; s.manualStep=true; render(); }; })(i); }
+  return v;
+}
+var render=mount(compute); render();
+setInterval(function(){ if(!state.manualView){ state.after=!state.after; render(); } },2800);
+setInterval(function(){ if(!state.manualStep){ state.step=(state.step+1)%4; render(); } },2600);
+(function(){
+  var full=function(i){ return hooks[i][0].length+hooks[i][1].length; };
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ state.chars=full(0); render(); return; }
+  var dir=1;
+  function tick(){
+    var h=state.hook, c=state.chars;
+    if(dir===1 && c<full(h)){ state.chars=c+1; render(); setTimeout(tick,45); }
+    else if(dir===1){ dir=-1; setTimeout(tick,2600); }
+    else if(c>0){ state.chars=c-1; render(); setTimeout(tick,18); }
+    else { dir=1; state.hook=(h+1)%2; render(); setTimeout(tick,400); }
+  }
+  setTimeout(tick,600);
+})();
+</script>
+<script>
+(function(){
+  var sec=document.getElementById('how'); if(!sec) return;
+  var track=sec.querySelector('.how-track');
+  var tabs=[].slice.call(sec.querySelectorAll('.how-tab'));
+  var dots=[].slice.call(sec.querySelectorAll('.how-dot'));
+  var fill=sec.querySelector('.how-fill'), hint=sec.querySelector('.how-hint');
+  var step=0;
+  var mq=window.matchMedia('(max-width: 820px)');
+  function mode(){ sec.classList.toggle('how-js', mq.matches); if(mq.matches){ onScroll(); } }
+  function show(){
+    sec.querySelectorAll('[role="tabpanel"] ol > li').forEach(function(li,i){ li.classList.toggle('on', (i%4)===step); });
+    dots.forEach(function(d,i){ d.classList.toggle('on',i===step); d.classList.toggle('done',i<step); d.setAttribute('aria-current', i===step?'step':'false'); });
+    fill.style.width=(step/3*100)+'%';
+    hint.style.opacity = step===3 ? 0 : 1;
+  }
+  function onScroll(){
+    if(!mq.matches) return;
+    var r=track.getBoundingClientRect(), total=track.offsetHeight-window.innerHeight;
+    var prog = total>0 ? Math.min(1,Math.max(0,-r.top/total)) : 0;
+    var n=Math.min(3,Math.floor(prog*4));
+    if(n!==step){ step=n; show(); }
+  }
+  function pick(t){
+    tabs.forEach(function(x){
+      var on=x===t;
+      x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
+      var pn=document.getElementById(x.getAttribute('aria-controls')); if(pn) pn.hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ pick(t); });
+    t.addEventListener('keydown',function(e){
+      if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft') return;
+      var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; pick(n); n.focus();
+    });
+  });
+  dots.forEach(function(d,i){
+    d.addEventListener('click',function(){
+      var top=track.getBoundingClientRect().top+window.pageYOffset, total=track.offsetHeight-window.innerHeight;
+      window.scrollTo({top: top + (i/4+0.04)*total, behavior: 'smooth'});
+    });
+  });
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if(mq.addEventListener) mq.addEventListener('change',mode); else mq.addListener(mode);
+  show(); mode();
+})();
+</script>
+<script>
+(function(){
+  var stick=document.querySelector('.how-stick'), cv=stick&&stick.querySelector('.how-bg'); if(!cv) return;
+  var ctx=cv.getContext('2d'), cw=15, ch=22, cols=0, rows=0, grid=[], dpr=1, timer=null, visible=true;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){
+    dpr=Math.min(2,window.devicePixelRatio||1);
+    var w=stick.clientWidth, h=stick.clientHeight;
+    cv.width=Math.round(w*dpr); cv.height=Math.round(h*dpr);
+    cols=Math.ceil(w/cw); rows=Math.ceil(h/ch); grid=[];
+    for(var i=0;i<cols*rows;i++) grid.push(Math.random()<.5?'0':'1');
+    draw(null);
+  }
+  function draw(g){
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,cv.width,cv.height);
+    ctx.font="500 13px 'JetBrains Mono', ui-monospace, monospace"; ctx.textBaseline='top';
+    for(var r=0;r<rows;r++){
+      var shift=0, col='#262A32';
+      if(g && r>=g.row && r<g.row+g.h){ shift=g.dx; col='#434A57'; }
+      ctx.fillStyle=col;
+      for(var c=0;c<cols;c++) ctx.fillText(grid[r*cols+c], c*cw+shift, r*ch);
+    }
+  }
+  var glitch=null, glitchLeft=0;
+  function tick(){
+    if(!visible||document.hidden) return;
+    var n=Math.max(3,Math.floor(cols*rows*0.012));
+    for(var i=0;i<n;i++){ var k=(Math.random()*grid.length)|0; grid[k]=grid[k]==='0'?'1':'0'; }
+    if(glitchLeft>0){ glitchLeft--; if(!glitchLeft) glitch=null; }
+    else if(Math.random()<0.08){ glitch={row:(Math.random()*rows)|0,h:1+((Math.random()*3)|0),dx:((Math.random()*2-1)*40)|0}; glitchLeft=2; }
+    draw(glitch);
+  }
+  size();
+  if(!still){ timer=setInterval(tick,110); }
+  var rt; window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(size,150); });
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(e){ visible=e[0].isIntersecting; }).observe(stick); }
+})();
+</script>
 </body>
 </html>
