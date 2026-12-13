@@ -143,7 +143,7 @@
 <span style="font-size: 14px; color: #9BA3AF">Total</span>
 <span aria-live="polite" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 44px; line-height: 1">$<span data-t="total"></span></span>
 </div>
-<a href="#" data-href="buyHref" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 14px 22px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Buy now</a>
+<a href="https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03" data-href="buyHref" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-weight: 600; padding: 14px 22px; border-radius: 999px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Buy now</a>
 <span style="font-size: 13px; color: #9BA3AF; text-align: center">Secure checkout by Stripe</span>
 </div>
 </div>
@@ -189,13 +189,13 @@ function mount(compute){
 
 var state={hook:0, chars:0, after:true, pkg:0, extra:0, step:0, manualView:false, manualStep:false};
 var hooks=[['Your app works. ','Your users just can\u2019t find anything.'],['Every confused tap is ','a user you\u2019re about to lose.']];
-/* STRIPE PAYMENT LINKS (live). To change a price, make a new link in Stripe and paste it here and in the three buttons in the order section. */
+/* STRIPE PAYMENT LINKS (live). To change a price, make a new link in Stripe and paste it here and in the two buttons in the order section. */
 var BUY={
  review:'https://buy.stripe.com/aFa5kD9ESeJX4jKaGP3ks03',
  redesign:'https://buy.stripe.com/cNi6oH04i1Xb7vW16f3ks07'};
 var pk=[
  {code:'review', price:'$40', title:'UX review', detail:'Your whole app, iOS and Android, with recommended UX changes', total:'40', label:'UX review', delivery:'3\u20134 business days', link:BUY.review},
- {code:'redesign', price:'From $250', title:'Full redesign', detail:'A complete redesign, plus pros and cons of what already works and what doesn\u2019t', total:'250+', label:'Full redesign', delivery:'Timing agreed after you order', link:BUY.redesign}];
+ {code:'redesign', price:'From $250', title:'Full redesign', detail:'A complete redesign, plus pros and cons of what already works and what doesn\u2019t', total:'250+', label:'Full redesign', delivery:'1 week to 10 days', link:BUY.redesign}];
 function compute(){
   var s=state;
   var onBtn='background: #3B82F6; color: #fff', offBtn='background: transparent; color: #9BA3AF';
