@@ -23,9 +23,61 @@
 <a href="#order" class="btn" style="text-decoration: none; background: #4CC9F0; color: #0A0C10; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 18px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; flex: none">Order</a>
 </header>
 
-<section style="background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 64px 64px">
-<div style="max-width: 1160px; margin: 0 auto; padding: clamp(56px, 9vw, 112px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<section class="hero" style="position: relative; overflow: hidden; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 64px 64px, 64px 64px">
+<div class="hero-bg" aria-hidden="true"><div class="hero-float"><div class="hero-tilt">
+<div style="position: relative">
+<!-- phone -->
+<div aria-hidden="true" style="position: relative; width: 248px; height: 500px; border-radius: 42px; background: #1A1E26; padding: 9px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 20px 50px rgba(0,0,0,0.45)">
+<div style="position: relative; overflow: hidden; width: 100%; height: 100%; border-radius: 34px; background: #F5F6F8; padding: 40px 16px 0; box-sizing: border-box; color: #0A0C10">
+<span style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 70px; height: 20px; border-radius: 10px; background: #0A0C10"></span>
+<span style="position: absolute; left: 0; right: 0; top: -10%; height: 2px; z-index: 4; background: #60A5FA; animation: scan 3.4s linear infinite"></span>
+<span style="position: absolute; top: 12px; left: 22px; font-family: Inter, sans-serif; font-size: 11px; font-weight: 600">9:41</span>
+<span style="position: absolute; top: 15px; right: 22px; width: 20px; height: 10px; border-radius: 3px; border: 1.5px solid #0A0C10; box-sizing: border-box"></span>
+<p style="margin: 0; font-size: 11px; color: #7C8595">Good morning</p>
+<p style="margin: 0 0 12px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em">Today</p>
+<!-- progress card -->
+<div style="background: #0A0C10; color: #F2F4F7; border-radius: 18px; padding: 14px; display: flex; align-items: center; gap: 12px">
+<svg width="54" height="54" viewBox="0 0 54 54" style="flex: none"><circle cx="27" cy="27" r="22" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="6"/><circle cx="27" cy="27" r="22" fill="none" stroke="#4CC9F0" stroke-width="6" stroke-linecap="round" stroke-dasharray="92 138" transform="rotate(-90 27 27)"/></svg>
+<div style="flex: 1; min-width: 0">
+<p style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">4 of 6 done</p>
+<p style="margin: 0 0 8px; font-size: 10px; color: #9BA3AF">Daily goal</p>
+<span style="position: relative; display: inline-block; background: #4CC9F0; color: #0A0C10; font-size: 10px; font-weight: 600; padding: 5px 14px; border-radius: 999px">Go</span>
+</div>
+</div>
+<p style="margin: 14px 0 8px; font-size: 11px; font-weight: 600; color: #7C8595">Up next</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 14px; padding: 9px 10px">
+<span style="width: 30px; height: 30px; border-radius: 50%; background: #DFF4FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">Morning walk</span><span style="display: block; font-size: 10px; color: #7C8595">20 min · 8:00</span></span>
+<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#9BA3AF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 5l7 7-7 7"/></svg>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 14px; padding: 9px 10px">
+<span style="width: 30px; height: 30px; border-radius: 50%; background: #DFF4FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">Read 10 pages</span><span style="display: block; font-size: 10px; color: #7C8595">Evening · 9:00</span></span>
+<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#9BA3AF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 5l7 7-7 7"/></svg>
+</div>
+</div>
+<!-- tab bar -->
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 58px; background: #FFFFFF; border-top: 1px solid #E1E4EA; display: flex; align-items: center; justify-content: space-around; padding: 0 10px 6px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F7FA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v10H3z"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4BAC4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+</div>
+</div>
+</div>
+<!-- numbered pins on the phone -->
+<span aria-hidden="true" class="pin c2" style="top: 172px; left: 154px">1</span>
+<span aria-hidden="true" class="pin c3" style="top: 320px; right: 20px; animation-delay: 1s">2</span>
+<span aria-hidden="true" class="pin c3b" style="bottom: 56px; left: 141px; animation-delay: 2s">3</span>
+<!-- review notes that appear one at a time -->
+<div aria-hidden="true" class="callout k1" style="top: 76px; right: -30px"><span>01</span>Name the action, not “Go”.</div>
+<div aria-hidden="true" class="callout k2" style="top: 382px; left: -30px; animation-delay: 3s"><span>02</span>Rows need 44 pt to tap.</div>
+<div aria-hidden="true" class="callout k3" style="top: 382px; right: -30px; animation-delay: 6s"><span>03</span>Add labels to icons.</div>
+</div>
+</div></div></div><div class="hero-scrim"></div>
+<div style="position: relative; z-index: 2; max-width: 1160px; margin: 0 auto; padding: clamp(56px, 9vw, 112px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <p class="rise" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #4CC9F0; display: flex; align-items: center; gap: 10px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #4CC9F0; animation: ping 2s infinite"></span>app_review — report in 3–4 business days</p>
 <h1 class="rise" style="position: relative; margin: 0; min-height: 4.2em; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.035em; animation-delay: .1s"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Your app works. Your users just can’t find anything.</span><span aria-hidden="true"><span data-t="typedA"></span><span class="gt" style="font-weight: 600"><span data-t="typedB"></span></span><span style="display: inline-block; width: 0.08em; height: 0.9em; margin-left: 0.06em; vertical-align: -0.08em; background: #60A5FA; animation: blink 1s steps(1) infinite"></span></span></h1>
 <p class="rise" style="margin: 0; max-width: 520px; font-size: clamp(17px, 2vw, 19px); color: #9BA3AF; animation-delay: .2s">I find exactly where people get lost in your app, then show you what should go where, so every screen makes sense on the first try. Every fix follows Apple’s and Google’s rules.</p>
@@ -35,32 +87,6 @@
 </div>
 </div>
 
-<div class="rise" style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: center; gap: 20px; animation-delay: .35s">
-<div role="group" aria-label="Compare screens" style="display: flex; padding: 4px; border: 1px solid rgba(255,255,255,0.14); border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
-<button type="button" aria-pressed="false" data-ap="beforeOn" data-click="showBefore" class="pick" style="border: 0; cursor: pointer; font: inherit; padding: 10px 20px; min-height: 44px; border-radius: 999px" data-h="beforeBtn">before</button>
-<button type="button" aria-pressed="false" data-ap="afterOn" data-click="showAfter" class="pick" style="border: 0; cursor: pointer; font: inherit; padding: 10px 20px; min-height: 44px; border-radius: 999px" data-h="afterBtn">after</button>
-</div>
-<div style="animation: float 6s ease-in-out infinite">
-<div aria-hidden="true" style="position: relative; width: 252px; height: 524px; border-radius: 40px; background: #1A1E26; padding: 9px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.12)">
-<div style="position: relative; overflow: hidden; width: 100%; height: 100%; border-radius: 32px; background: #0F0F26">
-<img src="assets/helm-before.jpg" alt="" width="644" height="1400" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s" data-h="beforeLayer">
-<div style="position: absolute; inset: 0; overflow: hidden; transition: opacity .6s" data-h="afterLayer"><div class="scr">
-<span class="scr-time">12:03</span><span class="scr-island"></span>
-<span class="scr-close">Close</span>
-<span class="scr-logo"><img src="assets/helm-logo.png" alt="" width="196" height="222"></span>
-<h3 class="scr-h">Continue Interpreting<br>Your Dreams</h3>
-<p class="scr-sub">Choose a one time dream pack to continue finding<br>the meaning behind your dreams</p>
-<div class="scr-card" style="top:1052px"><b>1 Dream Interpretation</b><strong>$0.99</strong><i class="moon"></i><i class="st" style="left:172px;top:56px;width:34px;height:34px;opacity:1"></i><i class="st" style="left:907px;top:181px;width:44px;height:44px;opacity:1"></i></div>
-<div class="scr-card" style="top:1392px"><b>5 Dream Interpretations</b><strong>$4.99</strong><i class="st" style="left:67px;top:63px;width:50px;height:50px;opacity:1"></i><i class="st" style="left:851px;top:50px;width:36px;height:36px;opacity:1"></i><i class="st" style="left:968px;top:114px;width:26px;height:26px;opacity:1"></i><i class="st" style="left:928px;top:167px;width:52px;height:52px;opacity:1"></i><i class="st" style="left:138px;top:199px;width:26px;height:26px;opacity:1"></i></div>
-<div class="scr-card best" style="top:1732px"><i class="cl" style="left:90px;top:100px;width:170px;height:84px"></i><i class="cl" style="left:760px;top:60px;width:130px;height:72px"></i><i class="cl" style="left:-10px;top:260px;width:220px;height:150px"></i><i class="cl" style="left:855px;top:275px;width:200px;height:130px"></i><b style="top:108px">15 Dream Interpretations</b><strong style="top:176px;font-size:90px">$9.99</strong><em>Only $0.67 per dream</em></div><span class="badge">Best value</span>
-<span class="scr-restore">Restore Purchases</span>
-</div></div>
-</div>
-</div>
-</div>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA3AF"><span data-t="caption"></span></p>
-<p style="margin: 0; max-width: 300px; text-align: center; font-size: 14px; color: #9BA3AF">Real screens from Helm, an app I built.</p>
-</div>
 </div>
 </section>
 
@@ -71,47 +97,54 @@
 </div>
 </div>
 
-<section aria-labelledby="how-h" style="background: #F5F6F8; color: #0A0C10">
-<div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) 24px; display: flex; flex-direction: column; gap: 32px">
+<section id="how" class="how" aria-labelledby="how-h" style="background: #F5F6F8; color: #0A0C10">
+<div class="how-track">
+<div class="how-stick">
+<div class="how-inner">
+<div class="how-head">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0F7FA3">// process</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #047857">// process</span>
 <h2 id="how-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">How it works</h2>
 </div>
-<div aria-hidden="true" style="height: 2px; background: #E1E4EA; border-radius: 2px; overflow: hidden"><div style="height: 100%; background: #0F7FA3; transition: width .6s cubic-bezier(.2,.7,.2,1)" data-h="progress"></div></div>
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
-<li><button type="button" data-click="go0" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st0">
-<span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); padding: 16px; display: flex; flex-direction: column; gap: 8px"><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; border-radius: 5px; border: 1px solid rgba(127,140,160,0.5)"></span><span style="height: 16px; width: 64px; border-radius: 5px; background: #4CC9F0"></span></span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_01</span>
-<span>Pick a package and pay securely with Stripe.</span>
-</button></li>
-<li><button type="button" data-click="go1" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st1">
-<span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); padding: 16px; display: flex; align-items: center"><span style="width: 100%; border: 1px solid rgba(127,140,160,0.5); border-radius: 8px; padding: 8px 10px; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 10px"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">tester@…</span><span style="flex: none; background: #4CC9F0; color: #0A0C10; border-radius: 10px; padding: 1px 7px">invited</span></span></span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_02</span>
-<span>After you pay, I'll email you the address to add as a tester in TestFlight or Google Play internal testing.</span>
-</button></li>
-<li><button type="button" data-click="go2" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st2">
-<span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); display: flex; align-items: center; justify-content: center"><span style="border: 1px solid rgba(127,140,160,0.5); border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; font-family: 'JetBrains Mono', monospace; font-size: 11px"><span style="opacity: 0.7">invoice</span><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px">$<span data-t="invoice"></span></span><span style="align-self: flex-start; background: #4CC9F0; color: #0A0C10; border-radius: 10px; padding: 1px 7px">paid</span></span></span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_03</span>
-<span>I email you a receipt. Testing starts as soon as you've paid.</span>
-</button></li>
-<li><button type="button" data-click="go3" class="pick" style="width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px" data-h="st3">
-<span aria-hidden="true" style="height: 110px; width: 100%; box-sizing: border-box; border-radius: 12px; background: rgba(127,140,160,0.14); display: flex; align-items: center; justify-content: center"><span style="width: 76px; height: 92px; box-sizing: border-box; border: 1px solid rgba(127,140,160,0.5); border-radius: 6px; padding: 10px 8px; display: flex; flex-direction: column; gap: 8px"><span style="height: 5px; width: 70%; background: currentColor; opacity: 0.8; border-radius: 3px"></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span><span style="display: flex; align-items: center; gap: 4px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #4CC9F0"></span><span style="height: 3px; flex: 1; background: currentColor; opacity: 0.3"></span></span></span></span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7">step_04</span>
-<span>Get your recommended UX changes by email, top three fixes first. Redesigns include a pros and cons list.</span>
-</button></li>
+<div role="tablist" aria-label="Choose a package" class="how-tabs">
+<button type="button" role="tab" id="how-review-tab" aria-controls="how-review-panel" aria-selected="true" tabindex="0" class="how-tab pick">UX and UI review</button>
+<button type="button" role="tab" id="how-redesign-tab" aria-controls="how-redesign-panel" aria-selected="false" tabindex="-1" class="how-tab pick">Full redesign</button>
+</div>
+</div>
+<div class="how-dots" aria-label="Steps"><span class="how-line" aria-hidden="true"><span class="how-fill"></span></span><button type="button" class="how-dot" data-step="0" aria-label="Step 1 of 4">1</button><button type="button" class="how-dot" data-step="1" aria-label="Step 2 of 4">2</button><button type="button" class="how-dot" data-step="2" aria-label="Step 3 of 4">3</button><button type="button" class="how-dot" data-step="3" aria-label="Step 4 of 4">4</button></div>
+<div role="tabpanel" id="how-review-panel" aria-labelledby="how-review-tab" tabindex="0" style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4B5260">$40 · whole app, iOS and Android · report in 3–4 business days</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Order and share your app</h3><ul class="pts"><li>Pay at checkout</li><li>Enter your app name and a TestFlight, Google Play testing or store link</li><li>I email you the tester address within one business day</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #047857">step_02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">The UX check</h3><ul class="pts"><li>I use your app like a first-time user</li><li>I finish the main tasks and note where I hesitate</li><li>Covers onboarding, navigation, labels, errors and empty states</li><li>Checked against Nielsen’s 10 usability heuristics</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #BE185D">step_03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">The UI check</h3><ul class="pts"><li>Layout, spacing and visual hierarchy</li><li>Text size and contrast</li><li>Tap target sizes</li><li>Consistency between screens</li><li>Apple and Google store guidelines</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #B45309">step_04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your report</h3><ul class="pts"><li>Delivered by email in 3–4 business days</li><li>Every issue lists the screen, why it trips people up, a severity rating and a fix</li><li>Top three fixes come first</li></ul></li>
 </ol>
+</div>
+<div role="tabpanel" id="how-redesign-panel" aria-labelledby="how-redesign-tab" tabindex="0" hidden style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4B5260">From $250 · whole app · ready in 1 week to 10 days</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Order and tell me what you need</h3><ul class="pts"><li>Pay at checkout and share your app link</li><li>Use the notes box to name the screens or flows that matter most</li><li>If your app needs more than the $250 covers, I confirm the price before I begin</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #047857">step_02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Review what you have</h3><ul class="pts"><li>I run the same UX and UI check first</li><li>So the redesign fixes real problems</li><li>I note what already works so we keep it</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #BE185D">step_03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Redesign the screens</h3><ul class="pts"><li>New layout, hierarchy and flow</li><li>Consistent styles across screens</li><li>Follows Apple and Google design guidelines so it holds up in store review</li></ul></li>
+<li style="background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #B45309">step_04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Delivery and walkthrough</h3><ul class="pts"><li>Redesigned screens by email in 1 week to 10 days</li><li>A pros and cons list of what worked and what didn’t</li><li>The reason behind each change</li></ul></li>
+</ol>
+</div>
+<p class="how-hint" aria-hidden="true">Keep scrolling to see the next step</p>
+</div>
+</div>
 </div>
 </section>
 
 <section id="pricing" aria-labelledby="pricing-h" style="background: #F5F6F8; color: #0A0C10; border-top: 1px solid #E1E4EA">
 <div style="max-width: 1160px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0F7FA3">// pricing</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #BE185D">// pricing</span>
 <h2 id="pricing-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.03em">Pick your package</h2>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<div role="group" aria-label="Package" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+<div role="group" aria-label="Package" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
 
 <button type="button" aria-pressed="false" data-ap="p0On" data-click="p0Pick" class="pick" style="text-align: left; cursor: pointer; font: inherit; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-height: 180px" data-h="p0Style">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.7"><span data-t="p0Code"></span></span>
@@ -195,6 +228,7 @@ var pk=[
 function compute(){
   var s=state;
   var onBtn='background: #3B82F6; color: #fff', offBtn='background: transparent; color: #9BA3AF';
+  var dotOn='width: 18px; background: #fff', dotOff='width: 6px; background: rgba(255,255,255,0.45)';
   var shown='opacity: 1; transform: none', hidden='opacity: 0; transform: scale(0.97)';
   var dark='background: #0A0C10; color: #F2F4F7; border: 1px solid #0A0C10', light='background: #FFFFFF; color: #0A0C10; border: 1px solid #E1E4EA';
   var hk=hooks[s.hook], nA=Math.min(s.chars,hk[0].length);
@@ -203,7 +237,7 @@ function compute(){
     beforeOn:s.after?'false':'true', afterOn:s.after?'true':'false',
     beforeBtn:s.after?offBtn:onBtn, afterBtn:s.after?onBtn:offBtn,
     beforeLayer:s.after?hidden:shown, afterLayer:s.after?shown:hidden,
-    caption:s.after?'after: one price per card, best value called out':'before: long benefit list, buy button below',
+    dotBefore:s.after?dotOff:dotOn, dotAfter:s.after?dotOn:dotOff,
     showBefore:function(){ s.after=false; s.manualView=true; render(); },
     showAfter:function(){ s.after=true; s.manualView=true; render(); },
     sumPkg:pk[s.pkg].label,
@@ -236,6 +270,55 @@ setInterval(function(){ if(!state.manualStep){ state.step=(state.step+1)%4; rend
     else { dir=1; state.hook=(h+1)%2; render(); setTimeout(tick,400); }
   }
   setTimeout(tick,600);
+})();
+</script>
+<script>
+(function(){
+  var sec=document.getElementById('how'); if(!sec) return;
+  var track=sec.querySelector('.how-track');
+  var tabs=[].slice.call(sec.querySelectorAll('.how-tab'));
+  var dots=[].slice.call(sec.querySelectorAll('.how-dot'));
+  var fill=sec.querySelector('.how-fill'), hint=sec.querySelector('.how-hint');
+  var step=0;
+  var mq=window.matchMedia('(max-width: 820px)');
+  function mode(){ sec.classList.toggle('how-js', mq.matches); if(mq.matches){ onScroll(); } }
+  function show(){
+    sec.querySelectorAll('[role="tabpanel"] ol > li').forEach(function(li,i){ li.classList.toggle('on', (i%4)===step); });
+    dots.forEach(function(d,i){ d.classList.toggle('on',i===step); d.classList.toggle('done',i<step); d.setAttribute('aria-current', i===step?'step':'false'); });
+    fill.style.width=(step/3*100)+'%';
+    hint.style.opacity = step===3 ? 0 : 1;
+  }
+  function onScroll(){
+    if(!mq.matches) return;
+    var r=track.getBoundingClientRect(), total=track.offsetHeight-window.innerHeight;
+    var prog = total>0 ? Math.min(1,Math.max(0,-r.top/total)) : 0;
+    var n=Math.min(3,Math.floor(prog*4));
+    if(n!==step){ step=n; show(); }
+  }
+  function pick(t){
+    tabs.forEach(function(x){
+      var on=x===t;
+      x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
+      var pn=document.getElementById(x.getAttribute('aria-controls')); if(pn) pn.hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ pick(t); });
+    t.addEventListener('keydown',function(e){
+      if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft') return;
+      var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length]; pick(n); n.focus();
+    });
+  });
+  dots.forEach(function(d,i){
+    d.addEventListener('click',function(){
+      var top=track.getBoundingClientRect().top+window.pageYOffset, total=track.offsetHeight-window.innerHeight;
+      window.scrollTo({top: top + (i/4+0.04)*total, behavior: 'smooth'});
+    });
+  });
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if(mq.addEventListener) mq.addEventListener('change',mode); else mq.addListener(mode);
+  show(); mode();
 })();
 </script>
 </body>
