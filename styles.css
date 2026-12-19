@@ -175,3 +175,24 @@ button.pick[aria-pressed="false"] .pick-tag::after{content:"choose"}
 button.pick[aria-pressed="true"] .pick-tag{color:#fff;background:#2563EB;border-color:#2563EB}
 button.pick[aria-pressed="true"] .pick-tag::before{background:#fff;border-color:#fff;box-shadow:inset 0 0 0 2px #2563EB}
 button.pick[aria-pressed="true"] .pick-tag::after{content:"selected"}
+
+/* before and after */
+.work{background:#FFFFFF;color:#0A0C10;border-top:1px solid #E1E4EA}
+.work-inner{max-width:1160px;margin:0 auto;padding:clamp(64px,9vw,112px) 24px;display:flex;flex-direction:column;gap:40px}
+.work-head{display:flex;flex-direction:column;gap:10px}
+.work-kicker,.work-kind{font-family:'JetBrains Mono',monospace;font-size:13px;color:#2563EB}
+.work-head h2{margin:0;font-family:Sora,sans-serif;font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.08;letter-spacing:-.03em}
+.work-card{background:#F5F6F8;border:1px solid #E1E4EA;border-radius:24px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:24px}
+.work-text{display:flex;flex-direction:column;gap:8px;max-width:620px}
+.work-text h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:24px;letter-spacing:-.01em}
+.work-text p{margin:0;color:#4B5260}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.shot{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.shot-tag{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;padding:4px 14px;border-radius:999px;background:#E1E4EA;color:#0A0C10}
+.shot-tag.after{background:#2563EB;color:#fff}
+.shot-frame{position:relative;width:100%;overflow:hidden;box-sizing:border-box;background:#E9ECF1;border:1px solid #D3D8E0;border-radius:16px;display:flex;align-items:center;justify-content:center}
+.shot-frame.website{aspect-ratio:16/10}
+.shot-frame.app{aspect-ratio:9/19.5;max-width:260px;border-radius:30px}
+.shot-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.shot-empty{font-size:14px;color:#4B5260;text-align:center;padding:12px}
+@media (max-width:640px){.shots:has(.website){grid-template-columns:1fr}.shots{gap:12px}}
