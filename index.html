@@ -125,7 +125,7 @@
 <div role="tabpanel" id="how-redesign-panel" aria-labelledby="how-redesign-tab" tabindex="0" hidden style="display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4B5260">From $450 · up to 5 screens · ready in 1 week to 10 days</p>
 <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
-<li style="--step: #2563EB; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Tell me what you need</h3><ul class="pts"><li><span><strong>Pay</strong> at checkout and share your app link</span></li><li><span><strong>Name the screens</strong> or flows that matter most</span></li><li><span><strong>Up to 5 screens</strong> for $450. If you need more, I confirm the price first</span></li></ul></li>
+<li style="--step: #2563EB; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #2563EB">step_01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Tell me what you need</h3><ul class="pts"><li><span><strong>Pay</strong> at checkout and share your app link</span></li><li><span><strong>Name the screens</strong> or flows that matter most</span></li><li><span><strong>5 screens</strong> for $450, plus $60 for each extra screen</span></li></ul></li>
 <li style="--step: #047857; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #047857">step_02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Review what you have</h3><ul class="pts"><li><span><strong>Same UX and UI check</strong> as the review</span></li><li><span><strong>Real problems</strong> guide the redesign</span></li><li><span><strong>What already works</strong> stays</span></li></ul></li>
 <li style="--step: #BE185D; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #BE185D">step_03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Redesign the screens</h3><ul class="pts"><li><span><strong>New layout,</strong> hierarchy and flow</span></li><li><span><strong>Consistent styles</strong> across screens</span></li><li><span><strong>Apple and Google</strong> design guidelines followed</span></li></ul></li>
 <li style="--step: #B45309; background: #FFFFFF; border: 1px solid #E1E4EA; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #B45309">step_04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your new screens</h3><ul class="pts"><li><span><strong>By email</strong> in 1 week to 10 days</span></li><li><span><strong>Pros and cons</strong> of what worked and what didn’t</span></li><li><span><strong>The reason</strong> behind each change</span></li></ul></li>
@@ -208,12 +208,13 @@
 <span style="font-size: 14px; opacity: 0.72"><span data-t="p1Detail"></span></span>
 </button>
 </div>
-<p style="margin: 0; font-size: 14px; color: #4B5260">The redesign starts at $450 for up to 5 screens. If your app needs more than that, I'll confirm the price with you before I begin.</p>
+<p style="margin: 0; font-size: 14px; color: #4B5260">The redesign is $450 for 5 screens. Need more? Add them in the order summary at $60 per extra screen.</p>
 </div>
 <div style="flex: 1 1 300px; background: #0A0C10; color: #F2F4F7; border-radius: 24px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 32px 32px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4CC9F0">order.summary</span>
 <div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA3AF">
 <div style="display: flex; justify-content: space-between; gap: 12px"><span>package</span><span style="color: #F2F4F7; text-align: right"><span data-t="sumPkg"></span></span></div>
+<div data-h="screensRow" style="display: none; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span>screens</span><span style="display: flex; align-items: center; gap: 10px"><button type="button" data-click="lessScreens" aria-label="Remove a screen" style="border: 1px solid rgba(255,255,255,0.25); background: transparent; color: #F2F4F7; width: 36px; height: 36px; border-radius: 999px; font: inherit; font-size: 18px; cursor: pointer">&minus;</button><input id="screensInput" type="number" inputmode="numeric" min="5" max="50" step="1" value="5" aria-label="Number of screens (5 to 50)" style="width: 4.5ch; height: 36px; box-sizing: border-box; border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; background: rgba(255,255,255,0.06); color: #F2F4F7; font: inherit; font-size: 15px; text-align: center; -moz-appearance: textfield"><button type="button" data-click="moreScreens" aria-label="Add a screen" style="border: 1px solid rgba(255,255,255,0.25); background: transparent; color: #F2F4F7; width: 36px; height: 36px; border-radius: 999px; font: inherit; font-size: 18px; cursor: pointer">+</button></span></div><span style="font-size: 12px; color: #9BA3AF; text-align: right"><span data-t="extraNote"></span></span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px"><span>delivery</span><span style="color: #F2F4F7"><span data-t="delivery"></span></span></div>
 </div>
 <div style="border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; align-items: baseline; justify-content: space-between">
@@ -240,6 +241,7 @@ function mount(compute){
     });
     document.querySelectorAll('[data-t]').forEach(function(el){ var t=v[el.dataset.t]; if(el.textContent!==String(t)) el.textContent=t; });
     document.querySelectorAll('[data-ap]').forEach(function(el){ el.setAttribute('aria-pressed', v[el.dataset.ap]); });
+    var siEl=document.getElementById('screensInput'); if(siEl&&document.activeElement!==siEl) siEl.value=v.screens;
     document.querySelectorAll('[data-href]').forEach(function(el){ el.setAttribute('href', v[el.dataset.href]); });
     document.querySelectorAll('[data-al]').forEach(function(el){ el.setAttribute('aria-label', v[el.dataset.al]); });
     return v;
@@ -248,6 +250,18 @@ function mount(compute){
     var el=e.target.closest('[data-click]'); if(!el) return;
     var v=compute(); var fn=v[el.dataset.click]; if(fn) fn();
   });
+  var si=document.getElementById('screensInput');
+  if(si){
+    si.addEventListener('input', function(){
+      var n=parseInt(si.value,10);
+      if(!isNaN(n)&&n>=BASE_SCREENS&&n<=BASE_SCREENS+MAX_EXTRA){ state.extra=n-BASE_SCREENS; render(); }
+    });
+    si.addEventListener('change', function(){
+      var n=parseInt(si.value,10); if(isNaN(n)) n=BASE_SCREENS;
+      n=Math.max(BASE_SCREENS,Math.min(BASE_SCREENS+MAX_EXTRA,n));
+      state.extra=n-BASE_SCREENS; si.value=n; render();
+    });
+  }
   return render;
 }
 
@@ -256,10 +270,13 @@ var hooks=[['Your app works. ','Your users just can\u2019t find anything.'],['Ev
 /* STRIPE PAYMENT LINKS (live). To change a price, make a new link in Stripe and paste it here and in the two buttons in the order section. */
 var BUY={
  review:'https://buy.stripe.com/bJe00j8AO31f9E4dT13ks08',
- redesign:'https://buy.stripe.com/fZuaEX8AO1Xb5nOg193ks09'};
+ redesign:'https://buy.stripe.com/fZuaEX8AO1Xb5nOg193ks09',
+ /* $450 redesign + adjustable "Extra redesign screen" ($60 each), used when extra screens are added */
+ redesignPlus:'https://buy.stripe.com/aFa6oH04i9pDeYo6qz3ks0a'};
+var EXTRA_PRICE=60, BASE_SCREENS=5, MAX_EXTRA=45;
 var pk=[
  {code:'review', price:'$75', title:'UX review', detail:'Your whole app, iOS and Android, with recommended UX changes', total:'75', label:'UX review', delivery:'3\u20134 business days', link:BUY.review},
- {code:'redesign', price:'From $450', title:'Full redesign', detail:'Up to 5 screens redesigned, plus pros and cons of what already works and what doesn\u2019t', total:'450+', label:'Full redesign', delivery:'1 week to 10 days', link:BUY.redesign}];
+ {code:'redesign', price:'From $450', title:'Full redesign', detail:'5 screens redesigned (+$60 per extra screen), plus pros and cons of what already works and what doesn\u2019t', total:'450', label:'Full redesign', delivery:'1 week to 10 days', link:BUY.redesign}];
 function compute(){
   var s=state;
   var onBtn='background: #3B82F6; color: #fff', offBtn='background: transparent; color: #9BA3AF';
@@ -277,9 +294,16 @@ function compute(){
     showAfter:function(){ s.after=true; s.manualView=true; render(); },
     sumPkg:pk[s.pkg].label,
     delivery:pk[s.pkg].delivery,
-    total:pk[s.pkg].total,
-    invoice:(s.pkg===1?'450.00':'75.00'),
-    buyHref:pk[s.pkg].link,
+    total:(s.pkg===1?String(450+EXTRA_PRICE*s.extra):pk[s.pkg].total),
+    invoice:(s.pkg===1?(450+EXTRA_PRICE*s.extra)+'.00':'75.00'),
+    buyHref:(s.pkg===1&&s.extra>0?BUY.redesignPlus:pk[s.pkg].link),
+    screens:String(BASE_SCREENS+s.extra),
+    extraNote:(s.extra>0?s.extra+' extra \u00d7 $'+EXTRA_PRICE+'. Set extra screens to '+s.extra+' at checkout':'5 screens included'),
+    screensRow:(s.pkg===1?'display: flex':'display: none'),
+    lessOff:(s.extra===0?'true':'false'),
+    moreOff:(s.extra>=MAX_EXTRA?'true':'false'),
+    lessScreens:function(){ if(s.extra>0){ s.extra--; render(); } },
+    moreScreens:function(){ if(s.extra<MAX_EXTRA){ s.extra++; render(); } },
     progress:'width: '+((s.step+1)*25)+'%'
   };
   pk.forEach(function(p,i){
