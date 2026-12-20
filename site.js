@@ -47,8 +47,11 @@
   var ba = $('#ba-deen'), range = $('#ba-range');
   if (ba && range) {
     var setPos = function () {
-      ba.style.setProperty('--pos', range.value + '%');
-      range.setAttribute('aria-valuetext', range.value + '% before, ' + (100 - range.value) + '% after');
+      var v = +range.value;
+      ba.style.setProperty('--pos', v + '%');
+      ba.classList.toggle('at-start', v < 4);
+      ba.classList.toggle('at-end', v > 96);
+      range.setAttribute('aria-valuetext', v === 100 ? 'Showing the original design' : v === 0 ? 'Showing the redesign' : v + '% before, ' + (100 - v) + '% after');
     };
     range.addEventListener('input', setPos); setPos();
   }
