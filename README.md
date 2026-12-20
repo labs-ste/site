@@ -4,17 +4,25 @@ A plain static website: no frameworks and no build step. Open `index.html` in a 
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page |
-| `app-reviews.html` | App Reviews page: pricing, Buy buttons, how it works |
-| `thanks.html` | Page buyers land on after paying |
-| `styles.css` | Shared animations and hover effects |
-| `favicon.svg` | Browser tab icon |
-
-Layout styles are written inline in each HTML file. The script at the bottom of `app-reviews.html` runs the animations and the package picker.
+| `index.html` | Home page: hero, featured work (Deen, Helm), UX audit demo, how it works, pricing, about, FAQ |
+| `site.css` | Styles for the home page |
+| `site.js` | Nav, hero motion, before/after slider, audit demo, process steps, pricing calculator |
+| `thanks.html` | Page buyers land on after paying (client brief), styled by `styles.css` |
+| `assets/work/deen/`, `assets/work/helm/` | Portfolio screenshots, each in 480px and 860px widths |
+| `app-reviews.html` | Old URL, redirects to the home page |
 
 ## Payments (Stripe Payment Links)
 
-There are two packages, a $75 UX review and a redesign from $450 (up to 5 screens). Each button goes to a Stripe Payment Link. They live in the `BUY` object near the bottom of `app-reviews.html` and in the two buttons in the "Ready when you are" section. To change a price, create a new link in the Stripe dashboard, paste its URL in both places, and deactivate the old link.
+Live links are in the `BUY` object in `site.js`: review ($75), redesign ($450, 5 screens) and redesignPlus ($450 plus an adjustable "Extra redesign screen" at $60). To change a price, make a new link in Stripe, paste it there and deactivate the old one.
+
+**Extra screens:** Payment Links can't receive a quantity from the website, so when someone picks more than 5 screens the order summary tells them exactly what to set "Extra redesign screen" to at checkout. To fill it in automatically you'd need a small server function (for example a Vercel or Netlify function) that creates a Stripe Checkout Session with `quantity` set, and the Buy button would call it instead of using a Payment Link.
+
+## Adding portfolio screenshots
+
+Export at full phone resolution, then make two sizes so pages stay fast:
+
+    sips -Z 1040 -s format jpeg -s formatOptions 82 in.png --out assets/work/deen/NAME-480.jpg
+    sips -Z 1863 -s format jpeg -s formatOptions 82 in.png --out assets/work/deen/NAME-860.jpg
 
 ## Deploy
 
