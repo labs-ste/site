@@ -114,9 +114,11 @@ details.faq summary::before{content:">";color:#34D399;margin-right:10px;font-wei
 details.faq summary{justify-content:flex-start}details.faq summary::after{margin-left:auto}
 .hero-bg,[role="img"]{font-family:Inter,system-ui,sans-serif!important}
 
-.pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
-.pts li{position:relative;padding-left:18px;font-size:14px;line-height:1.5;color:#2B303B}
-.pts li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;border-radius:50%;background:#0A0C10}
+.pts{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column}
+.pts li{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-top:1px solid #E8EBF0;font-size:15px;line-height:1.45;color:#4B5260}
+.pts li:last-child{padding-bottom:0}
+.pts strong{font-weight:600;color:#0A0C10}
+.pts li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;background:var(--step,#2563EB);-webkit-mask:var(--tick) center/contain no-repeat;mask:var(--tick) center/contain no-repeat;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5.5 5.5L20 7'/%3E%3C/svg%3E")}
 
 /* Scroll-driven "How it works" */
 .how-inner{max-width:1160px;margin:0 auto;padding:clamp(56px,8vw,96px) 24px;display:flex;flex-direction:column;gap:28px}
